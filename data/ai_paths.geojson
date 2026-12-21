@@ -12,58 +12,45 @@
         "type": "LineString",
         "coordinates": [
           [
-            118.25,
-            15.25
-          ],
-          [
-            118.25,
-            15.25
+            117.8,
+            15.2
           ],
           [
             118.0,
             15.57
           ],
           [
-            117.2,
-            15.5
+            117.09,
+            15.55
           ],
           [
-            117.56,
-            15.56
+            116.92,
+            15.58
           ],
           [
-            116.6,
-            15.3
+            116.08,
+            15.33
           ],
           [
-            115.69,
+            116.82,
+            15.45
+          ],
+          [
+            116.8,
+            15.4
+          ],
+          [
+            115.62,
             15.38
           ],
           [
-            116.42,
-            15.42
+            116.82,
+            15.45
+          ],
+          [
+            115.81,
+            15.5
           ]
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "time": "12-21 14:00",
-        "model": "ECMWF 質心追蹤",
-        "wind_speed": "45 km/h",
-        "pressure": "1011.8 hPa",
-        "category": "熱帶風暴",
-        "color": "#06b6d4",
-        "dist_hk": "896 km",
-        "position": "15.25°N, 118.25°E",
-        "type": "track_point"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          118.25,
-          15.25
         ]
       }
     },
@@ -76,15 +63,15 @@
         "pressure": "1011.4 hPa",
         "category": "熱帶風暴",
         "color": "#06b6d4",
-        "dist_hk": "896 km",
-        "position": "15.25°N, 118.25°E",
+        "dist_hk": "879 km",
+        "position": "15.2°N, 117.8°E",
         "type": "track_point"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          118.25,
-          15.25
+          117.8,
+          15.2
         ]
       }
     },
@@ -93,8 +80,8 @@
       "properties": {
         "time": "12-22 02:00",
         "model": "ECMWF 質心追蹤",
-        "wind_speed": "43 km/h",
-        "pressure": "1011.4 hPa",
+        "wind_speed": "41 km/h",
+        "pressure": "1011.5 hPa",
         "category": "熱帶風暴",
         "color": "#06b6d4",
         "dist_hk": "852 km",
@@ -114,19 +101,19 @@
       "properties": {
         "time": "12-22 05:00",
         "model": "ECMWF 質心追蹤",
-        "wind_speed": "41 km/h",
-        "pressure": "1011.5 hPa",
+        "wind_speed": "43 km/h",
+        "pressure": "1011.7 hPa",
         "category": "熱帶風暴",
         "color": "#06b6d4",
-        "dist_hk": "822 km",
-        "position": "15.5°N, 117.2°E",
+        "dist_hk": "813 km",
+        "position": "15.55°N, 117.09°E",
         "type": "track_point"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          117.2,
-          15.5
+          117.09,
+          15.55
         ]
       }
     },
@@ -135,19 +122,19 @@
       "properties": {
         "time": "12-22 14:00",
         "model": "ECMWF 質心追蹤",
-        "wind_speed": "31 km/h",
-        "pressure": "1010.6 hPa",
+        "wind_speed": "38 km/h",
+        "pressure": "1010.8 hPa",
         "category": "熱帶低氣壓",
         "color": "#3b82f6",
-        "dist_hk": "832 km",
-        "position": "15.56°N, 117.56°E",
+        "dist_hk": "803 km",
+        "position": "15.58°N, 116.92°E",
         "type": "track_point"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          117.56,
-          15.56
+          116.92,
+          15.58
         ]
       }
     },
@@ -156,19 +143,61 @@
       "properties": {
         "time": "12-22 17:00",
         "model": "ECMWF 質心追蹤",
-        "wind_speed": "33 km/h",
-        "pressure": "1011.0 hPa",
+        "wind_speed": "37 km/h",
+        "pressure": "1010.6 hPa",
         "category": "熱帶低氣壓",
         "color": "#3b82f6",
-        "dist_hk": "821 km",
-        "position": "15.3°N, 116.6°E",
+        "dist_hk": "803 km",
+        "position": "15.33°N, 116.08°E",
         "type": "track_point"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          116.6,
-          15.3
+          116.08,
+          15.33
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time": "12-23 02:00",
+        "model": "ECMWF 質心追蹤",
+        "wind_speed": "35 km/h",
+        "pressure": "1011.8 hPa",
+        "category": "熱帶低氣壓",
+        "color": "#3b82f6",
+        "dist_hk": "813 km",
+        "position": "15.45°N, 116.82°E",
+        "type": "track_point"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.82,
+          15.45
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time": "12-23 14:00",
+        "model": "ECMWF 質心追蹤",
+        "wind_speed": "26 km/h",
+        "pressure": "1011.7 hPa",
+        "category": "熱帶低氣壓",
+        "color": "#3b82f6",
+        "dist_hk": "818 km",
+        "position": "15.4°N, 116.8°E",
+        "type": "track_point"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.8,
+          15.4
         ]
       }
     },
@@ -177,19 +206,40 @@
       "properties": {
         "time": "12-23 17:00",
         "model": "ECMWF 質心追蹤",
-        "wind_speed": "28 km/h",
-        "pressure": "1012.0 hPa",
+        "wind_speed": "27 km/h",
+        "pressure": "1011.6 hPa",
         "category": "熱帶低氣壓",
         "color": "#3b82f6",
-        "dist_hk": "788 km",
-        "position": "15.38°N, 115.69°E",
+        "dist_hk": "787 km",
+        "position": "15.38°N, 115.62°E",
         "type": "track_point"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          115.69,
+          115.62,
           15.38
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time": "12-24 14:00",
+        "model": "ECMWF 質心追蹤",
+        "wind_speed": "30 km/h",
+        "pressure": "1011.9 hPa",
+        "category": "熱帶低氣壓",
+        "color": "#3b82f6",
+        "dist_hk": "813 km",
+        "position": "15.45°N, 116.82°E",
+        "type": "track_point"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.82,
+          15.45
         ]
       }
     },
@@ -202,15 +252,15 @@
         "pressure": "1011.6 hPa",
         "category": "熱帶低氣壓",
         "color": "#3b82f6",
-        "dist_hk": "803 km",
-        "position": "15.42°N, 116.42°E",
+        "dist_hk": "778 km",
+        "position": "15.5°N, 115.81°E",
         "type": "track_point"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          116.42,
-          15.42
+          115.81,
+          15.5
         ]
       }
     }
