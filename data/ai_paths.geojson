@@ -4,63 +4,21 @@
     {
       "type": "Feature",
       "properties": {
-        "model": "預測軌跡連線",
-        "color": "#00f2fe",
-        "type": "track_line"
-      },
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            116.0,
-            15.43
-          ],
-          [
-            116.82,
-            15.45
-          ]
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "time": "12-23 17:00",
-        "model": "ECMWF 質心追蹤",
-        "wind_speed": "26 km/h",
-        "pressure": "1012.0 hPa",
-        "category": "熱帶低氣壓",
-        "color": "#3b82f6",
-        "dist_hk": "790 km",
-        "position": "15.43°N, 116.0°E",
-        "type": "track_point"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          116.0,
-          15.43
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "properties": {
         "time": "12-24 17:00",
         "model": "ECMWF 質心追蹤",
-        "wind_speed": "29 km/h",
-        "pressure": "1011.5 hPa",
+        "wind_speed": "28 km/h",
+        "pressure": "1011.9 hPa",
         "category": "熱帶低氣壓",
         "color": "#3b82f6",
-        "dist_hk": "813 km",
-        "position": "15.45°N, 116.82°E",
+        "dist_hk": "783 km",
+        "position": "15.53°N, 116.13°E",
         "type": "track_point"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          116.82,
-          15.45
+          116.13,
+          15.53
         ]
       }
     }
