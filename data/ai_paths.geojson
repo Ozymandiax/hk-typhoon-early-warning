@@ -12,12 +12,16 @@
         "type": "LineString",
         "coordinates": [
           [
-            118.67,
-            15.33
+            115.71,
+            16.81
           ],
           [
-            118.0,
-            15.57
+            113.79,
+            15.88
+          ],
+          [
+            113.17,
+            16.13
           ]
         ]
       }
@@ -25,42 +29,63 @@
     {
       "type": "Feature",
       "properties": {
-        "time": "12-26 14:00",
+        "time": "12-30 14:00",
         "model": "ECMWF 質心追蹤",
-        "wind_speed": "40 km/h",
-        "pressure": "1012.0 hPa",
+        "wind_speed": "17 km/h",
+        "pressure": "1011.8 hPa",
         "category": "熱帶低氣壓",
         "color": "#3b82f6",
-        "dist_hk": "910 km",
-        "position": "15.33°N, 118.67°E",
+        "dist_hk": "633 km",
+        "position": "16.81°N, 115.71°E",
         "type": "track_point"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          118.67,
-          15.33
+          115.71,
+          16.81
         ]
       }
     },
     {
       "type": "Feature",
       "properties": {
-        "time": "01-01 02:00",
+        "time": "12-31 14:00",
         "model": "ECMWF 質心追蹤",
-        "wind_speed": "29 km/h",
-        "pressure": "1011.6 hPa",
+        "wind_speed": "14 km/h",
+        "pressure": "1010.7 hPa",
         "category": "熱帶低氣壓",
         "color": "#3b82f6",
-        "dist_hk": "852 km",
-        "position": "15.57°N, 118.0°E",
+        "dist_hk": "717 km",
+        "position": "15.88°N, 113.79°E",
         "type": "track_point"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          118.0,
-          15.57
+          113.79,
+          15.88
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time": "12-31 17:00",
+        "model": "ECMWF 質心追蹤",
+        "wind_speed": "20 km/h",
+        "pressure": "1010.6 hPa",
+        "category": "熱帶低氣壓",
+        "color": "#3b82f6",
+        "dist_hk": "696 km",
+        "position": "16.13°N, 113.17°E",
+        "type": "track_point"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.17,
+          16.13
         ]
       }
     }
