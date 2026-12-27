@@ -12,16 +12,28 @@
         "type": "LineString",
         "coordinates": [
           [
-            112.33,
-            19.62
+            116.43,
+            17.29
           ],
           [
-            113.44,
-            19.53
+            114.42,
+            18.9
           ],
           [
-            112.09,
-            19.0
+            112.74,
+            18.09
+          ],
+          [
+            113.97,
+            16.34
+          ],
+          [
+            113.41,
+            15.91
+          ],
+          [
+            115.18,
+            15.18
           ]
         ]
       }
@@ -29,21 +41,21 @@
     {
       "type": "Feature",
       "properties": {
-        "time": "12-30 17:00",
+        "time": "12-30 14:00",
         "model": "ECMWF 質心追蹤",
-        "wind_speed": "12 km/h",
-        "pressure": "1010.9 hPa",
+        "wind_speed": "18 km/h",
+        "pressure": "1012.0 hPa",
         "category": "熱帶低氣壓",
         "color": "#3b82f6",
-        "dist_hk": "356 km",
-        "position": "19.62°N, 112.33°E",
+        "dist_hk": "607 km",
+        "position": "17.29°N, 116.43°E",
         "type": "track_point"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          112.33,
-          19.62
+          116.43,
+          17.29
         ]
       }
     },
@@ -52,19 +64,19 @@
       "properties": {
         "time": "12-31 02:00",
         "model": "ECMWF 質心追蹤",
-        "wind_speed": "20 km/h",
-        "pressure": "1010.9 hPa",
+        "wind_speed": "22 km/h",
+        "pressure": "1011.4 hPa",
         "category": "熱帶低氣壓",
         "color": "#3b82f6",
-        "dist_hk": "319 km",
-        "position": "19.53°N, 113.44°E",
+        "dist_hk": "381 km",
+        "position": "18.9°N, 114.42°E",
         "type": "track_point"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          113.44,
-          19.53
+          114.42,
+          18.9
         ]
       }
     },
@@ -73,19 +85,82 @@
       "properties": {
         "time": "12-31 05:00",
         "model": "ECMWF 質心追蹤",
-        "wind_speed": "27 km/h",
-        "pressure": "1010.8 hPa",
+        "wind_speed": "25 km/h",
+        "pressure": "1011.1 hPa",
         "category": "熱帶低氣壓",
         "color": "#3b82f6",
-        "dist_hk": "428 km",
-        "position": "19.0°N, 112.09°E",
+        "dist_hk": "493 km",
+        "position": "18.09°N, 112.74°E",
         "type": "track_point"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          112.09,
-          19.0
+          112.74,
+          18.09
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time": "12-31 14:00",
+        "model": "ECMWF 質心追蹤",
+        "wind_speed": "17 km/h",
+        "pressure": "1011.6 hPa",
+        "category": "熱帶低氣壓",
+        "color": "#3b82f6",
+        "dist_hk": "665 km",
+        "position": "16.34°N, 113.97°E",
+        "type": "track_point"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.97,
+          16.34
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time": "12-31 17:00",
+        "model": "ECMWF 質心追蹤",
+        "wind_speed": "17 km/h",
+        "pressure": "1010.9 hPa",
+        "category": "熱帶低氣壓",
+        "color": "#3b82f6",
+        "dist_hk": "717 km",
+        "position": "15.91°N, 113.41°E",
+        "type": "track_point"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          113.41,
+          15.91
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time": "01-01 05:00",
+        "model": "ECMWF 質心追蹤",
+        "wind_speed": "29 km/h",
+        "pressure": "1011.7 hPa",
+        "category": "熱帶低氣壓",
+        "color": "#3b82f6",
+        "dist_hk": "801 km",
+        "position": "15.18°N, 115.18°E",
+        "type": "track_point"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          115.18,
+          15.18
         ]
       }
     }
